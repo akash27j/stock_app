@@ -1,0 +1,25 @@
+/* forgot.css */
+/* Adjustments specifically for forgot password if needed */
+
+.auth-card h2 {
+  font-size: 1.6rem;
+}
+
+.auth-card input {
+  font-size: 1rem;
+}
+
+.auth-card .btn-otp {
+  margin-top: 0;
+}
+
+.auth-card .btn-verify {
+  padding: 12px;
+  height: 44px;
+  width: 120px;
+  font-size: 0.9rem;
+}
+
+.auth-card .btn-primary {
+  font-size: 1rem;
+}
